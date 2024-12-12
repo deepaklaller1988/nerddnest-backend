@@ -10,7 +10,6 @@ Thumbs.db
 
 # IDE settings
 .idea/
-.vscode/
 *.sublime-project
 *.sublime-workspace
 
@@ -19,9 +18,6 @@ Thumbs.db
 logs/
 
 # Sensitive data
-.env*
-.env
-.env.local
 .env.*.local
 
 # Compiled files
@@ -30,3 +26,4 @@ logs/
 *.so
 
 package-lock.json
+config.bat
